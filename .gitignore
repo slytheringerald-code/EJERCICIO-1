@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+*.js
+*.js.map
+*.d.ts
+*.d.ts.map
+
+# Keep config files
+!jest.config.js
+!eslintrc.js
+
+# OS specific
+.DS_Store
+Thumbs.db
